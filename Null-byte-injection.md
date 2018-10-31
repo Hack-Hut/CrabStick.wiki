@@ -28,6 +28,9 @@ This probably is not a real file. But with the null byte injection we will get t
 ```
 /home/wwwrun/../../etc/passwd
 ```
+**tldr;**
+The null byte injection (%00) just tells PHP to ignore the file extension requirement, allowing any file extension to be accessed. 
+
 # How do we exploit this in CrabStick 
 Simple 
 ```
