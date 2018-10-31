@@ -9,32 +9,32 @@ _Although the tool will probably work on Windows, this not been tested. If you d
 Simply run the following:
 
 
-Clone the repo 
+## Clone the repo 
 
 `git clone https://github.com/Hack-Hut/CrabStick`
 
 
-Enter the repo directory 
+## Enter the repo directory 
 
 `cd CrabStick`
 
 
-All the setup script to become an executable file
+## Make setup script to an executable file
 
 `chmod +x setup.sh`
 
 
-Run the setup script
+## Run the setup script
 
 `sudo ./setup.sh`
 
 
-Enter the source directory
+## Enter the source directory
 
 `cd src`
 
 
-Run the crabstick help message 
+## Run the crabstick help message 
 
 `python3 crabstick.py --help`
 
