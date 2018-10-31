@@ -10,26 +10,32 @@ Simply run the following:
 
 
 Clone the repo 
+
 `git clone https://github.com/Hack-Hut/CrabStick`
 
 
 Enter the repo directory 
+
 `cd CrabStick`
 
 
 All the setup script to become an executable file
+
 `chmod +x setup.sh`
 
 
 Run the setup script
+
 `sudo ./setup.sh`
 
 
 Enter the source directory
+
 `cd src`
 
 
 Run the crabstick help message 
+
 `python3 crabstick.py --help`
 
 The setup file will just install dependencies.
