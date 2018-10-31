@@ -26,8 +26,13 @@ Taking a quick look at this code we can see  that by adding a Null byte to the G
 ```
 This probably is not a real file. But with the null byte injection we will get the following instead. 
 ```
-/home/wwwrun/../../etc/passwd
+/home/wwwrun/../../etc/passwd [%00.php is dropped from the string]
 ```
+www.example.com/vuln.php?temp=../../../etc/passwd%00 
+
+
+***
+
 **tldr;**
 The null byte injection (%00) just tells PHP to ignore the file extension requirement, allowing any file extension to be accessed. 
 
