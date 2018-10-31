@@ -22,4 +22,5 @@
         * [Slashes](https://github.com/Hack-Hut/CrabStick/wiki/Filter-evasion-and-other-options#slashes)
             * [Double slashes](https://github.com/Hack-Hut/CrabStick/wiki/Filter-evasion-and-other-options#double-slash)
             * [Mega slashes](https://github.com/Hack-Hut/CrabStick/wiki/Filter-evasion-and-other-options#mega-slash)
-
+        * [DOT's](https://github.com/Hack-Hut/CrabStick/wiki/Filter-evasion-and-other-options#dots)
+ 
