@@ -29,14 +29,14 @@ User agents are a browsers way of letting the web-server know that the request w
 This is similar to SQLmap. 
 
 If you do want to be sneaky, I would recommend that you specify a different user-
-### Custom agent 
+### Custom user-agent 
  
 ```
 $ python crabstick.py --url="www.example.com/vuln.php?temp=puppy.png" --agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)" 
 ```
 The main reason for this feature is, if the web-server only accepts requests that contain a special user-agent. 
 
-### Random agent 
+### Random user-agent 
 Okay I know what you're thinking, "that seems like a lot of effort". So I added another option, this options will just pick a random user agent (from a dictionary) every request.  This requires much less effort and I would recommend using this option of pretty much every occasion. 
 
 ```
@@ -52,4 +52,5 @@ $ python crabstick.py --url="www.example.com/vuln.php?temp=puppy.png" --cookies=
 ```
 --cookies="<name 1>=<value 1>; <name n>=<value n>"
 ```
+
 
